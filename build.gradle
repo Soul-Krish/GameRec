@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' version '8.2.0' }
+android {
+    namespace 'local.gamecapture'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'local.gamecapture'
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName '0.1'
+    }
+}
